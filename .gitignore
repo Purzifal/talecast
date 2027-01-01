@@ -1,0 +1,34 @@
+# Your own things
+/Books/
+/Voices/
+/Inbox/
+/Synced/
+/Cache/
+/places.json
+/devices.json
+/downloads.log
+/Downloads/
+/inbox.json
+/settings.json
+/Pronunciations.txt
+*.tmp
+
+# Downloaded by Talecast
+/models/
+/engine/*
+!/engine/voxcpm-src/
+
+# Made by building
+/target/
+/dist/
+/Talecast
+/Talecast.exe
+__pycache__/
+
+# Never add sound, books or voice models by accident
+*.safetensors
+*.pth
+*.m4b
+*.m4a
+*.mp3
+*.epub

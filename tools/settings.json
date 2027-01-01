@@ -1,0 +1,7 @@
+{
+  "check_for_updates": false,
+  "close_to_tray": false,
+  "numbers_in_english": true,
+  "port": 7890,
+  "unload_after_minutes": 1
+}

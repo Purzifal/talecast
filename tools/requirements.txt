@@ -1,0 +1,12 @@
+# What the voice and matching workers need. Installed by setup.ps1.
+torch==2.16.0
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+numpy==2.5.5
+soundfile==0.14.0
+einops==0.8.2
+pydantic==2.14.4
+tqdm==4.70.2
+av==19.1.0
+msvc-runtime==14.51.36231
